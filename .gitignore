@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+env/
+
+# Generated ensembles and trajectory frames live outside the repository
+runs/
+*.npy
+frames*.npy
+
+# Figures are rebuilt by the notebooks; the ones in figures/ are committed on
+# purpose, anything written elsewhere is not
+/tmp_figures/

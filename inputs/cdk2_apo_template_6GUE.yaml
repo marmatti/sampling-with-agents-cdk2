@@ -1,0 +1,12 @@
+version: 1
+# Control run: apo CDK2 as in cdk2_apo.yaml (same sequence, same ColabFold alignment), but with one anchored
+# crystal chain as a structural template (6GUE chain C: Chelix 8.79 A, loop N-end H-bond 2.96 A).
+# It tests whether a template moves Boltz2 off the single unanchored answer it gives for every other input.
+sequences:
+  - protein:
+      id: A
+      sequence: MENFQKVEKIGEGTYGVVYKARNKLTGEVVALKKIRLDTETEGVPSTAIREISLLKELNHPNIVKLLDVIHTENKLYLVFEFLHQDLKKFMDASALTGIPLPLIKSYLFQLLQGLAFCHSHRVLHRDLKPQNLLINTEGAIKLADFGLARAFGVPVRTYTHEVVTLWYRAPEILLGCKYYSTAVDIWSLGCIFAEMVTRRALFPGDSEIDQLFRIFRTLGTPDEVVWPGVTSMPDYKPSFPKWARQDFSKVVPPLDEDGRSLLSQMLHYDPNKRISAKAALAHPFFQDVTKPVPHLRL
+      msa: inputs/cdk2_colabfold_msa.csv
+templates:
+  - pdb: inputs/templates/6GUE_C.pdb        # crystal chain used as template; see README
+    chain_id: A

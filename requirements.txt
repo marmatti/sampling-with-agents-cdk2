@@ -1,0 +1,9 @@
+# What the notebooks and the analysis need. The three generative models and
+# MODELLER are not listed: each was run in its own environment, and the classes
+# that call them import them inside their methods.
+numpy>=1.24
+pandas>=2.0
+mdtraj>=1.9.9
+matplotlib>=3.7
+biopython>=1.81
+jupyterlab>=4.0

@@ -1,0 +1,10 @@
+traj,inactive,active,chelix_out_loop_in,other,all_three_in,region_changes,first_time_inactive_us,final_region
+0,2,85,912,1,19,62,210,chelix_out_loop_in
+1,6,121,873,0,2,67,85,chelix_out_loop_in
+2,0,96,904,0,18,49,,chelix_out_loop_in
+3,143,115,742,0,15,107,415,chelix_out_loop_in
+4,9,168,822,1,3,54,111,chelix_out_loop_in
+5,7,242,750,1,7,67,122,chelix_out_loop_in
+6,26,181,792,1,3,109,91,chelix_out_loop_in
+7,1,92,907,0,8,69,157,chelix_out_loop_in
+all,194,1100,6702,4,75,584,,

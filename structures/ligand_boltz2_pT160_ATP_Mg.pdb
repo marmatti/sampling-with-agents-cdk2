@@ -1,0 +1,66 @@
+ATOM      1  PG  LIG B   1      94.865  94.875 128.297  1.00  0.00           P  
+ATOM      2  O1G LIG B   1      94.917  93.874 127.188  1.00  0.00           O  
+ATOM      3  O2G LIG B   1      96.163  95.638 128.461  1.00  0.00           O  
+ATOM      4  O3G LIG B   1      94.398  94.275 129.609  1.00  0.00           O  
+ATOM      5  PB  LIG B   1      93.182  97.151 128.728  1.00  0.00           P  
+ATOM      6  O1B LIG B   1      91.857  96.730 129.303  1.00  0.00           O  
+ATOM      7  O2B LIG B   1      94.210  97.602 129.709  1.00  0.00           O  
+ATOM      8  O3B LIG B   1      93.750  95.946 127.853  1.00  0.00           O  
+ATOM      9  PA  LIG B   1      94.026  99.277 126.998  1.00  0.00           P  
+ATOM     10  O1A LIG B   1      95.349  98.623 127.044  1.00  0.00           O  
+ATOM     11  O2A LIG B   1      93.923 100.640 127.626  1.00  0.00           O  
+ATOM     12  O3A LIG B   1      92.916  98.318 127.651  1.00  0.00           O  
+ATOM     13  O5' LIG B   1      93.569  99.403 125.455  1.00  0.00           O  
+ATOM     14  C5' LIG B   1      93.377  98.260 124.637  1.00  0.00           C  
+ATOM     15  C4' LIG B   1      93.902  98.523 123.220  1.00  0.00           C  
+ATOM     16  O4' LIG B   1      93.406  99.786 122.761  1.00  0.00           O  
+ATOM     17  C3' LIG B   1      95.413  98.644 123.157  1.00  0.00           C  
+ATOM     18  O3' LIG B   1      96.038  97.370 122.989  1.00  0.00           O  
+ATOM     19  C2' LIG B   1      95.608  99.553 121.955  1.00  0.00           C  
+ATOM     20  O2' LIG B   1      95.572  98.814 120.731  1.00  0.00           O  
+ATOM     21  C1' LIG B   1      94.408 100.482 122.026  1.00  0.00           C  
+ATOM     22  N9  LIG B   1      94.727 101.756 122.700  1.00  0.00           N  
+ATOM     23  C8  LIG B   1      94.727 101.983 124.021  1.00  0.00           C  
+ATOM     24  N7  LIG B   1      95.065 103.254 124.312  1.00  0.00           N  
+ATOM     25  C5  LIG B   1      95.293 103.868 123.133  1.00  0.00           C  
+ATOM     26  C6  LIG B   1      95.683 105.177 122.750  1.00  0.00           C  
+ATOM     27  N6  LIG B   1      95.924 106.155 123.658  1.00  0.00           N  
+ATOM     28  N1  LIG B   1      95.823 105.455 121.437  1.00  0.00           N  
+ATOM     29  C2  LIG B   1      95.587 104.499 120.529  1.00  0.00           C  
+ATOM     30  N3  LIG B   1      95.224 103.239 120.804  1.00  0.00           N  
+ATOM     31  C4  LIG B   1      95.079 102.916 122.099  1.00  0.00           C  
+TER      32      LIG B   1
+ATOM     33 MG   LIG C   1      96.505  97.470 127.980  1.00  0.00          Mg  
+TER      34      LIG C   1
+CONECT    1    2    3    4    8
+CONECT    2    1
+CONECT    3    1
+CONECT    4    1
+CONECT    5    6    7    8   12
+CONECT    6    5
+CONECT    7    5
+CONECT    8    1    5
+CONECT    9   10   11   12   13
+CONECT   10    9
+CONECT   11    9
+CONECT   12    5    9
+CONECT   13    9   14
+CONECT   14   13   15
+CONECT   15   14   16   17
+CONECT   16   15   21
+CONECT   17   15   18   19
+CONECT   18   17
+CONECT   19   17   20   21
+CONECT   20   19
+CONECT   21   16   19   22
+CONECT   22   21   23   31
+CONECT   23   22   24
+CONECT   24   23   25
+CONECT   25   24   26   31
+CONECT   26   25   27   28
+CONECT   27   26
+CONECT   28   26   29
+CONECT   29   28   30
+CONECT   30   29   31
+CONECT   31   22   25   30
+END
