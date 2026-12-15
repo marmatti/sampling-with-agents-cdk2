@@ -58,7 +58,8 @@ render/       the viewer script behind the ray-traced pictures of the loops
 scripts/      the shell scripts that queued the runs on the GPUs
 ```
 
-`workflow/__init__.py` lists every class and what it is for.
+`workflow/WORKFLOW.md` explains how a structure becomes a point in a figure
+and what each class is for; `workflow/__init__.py` lists them in order.
 
 ## The measuring stick
 
